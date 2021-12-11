@@ -26,7 +26,7 @@ installing `Python 3.7.12` while setting up the virtual environment in the proje
 virtualenv -p /usr/bin/python3 .
 ```
 
-<p align="right"><a href="#virtualenv_imp_note">Important note!</a></p>
+<p align="right"><a href="#important-note">Important note!</a></p>
 
 **Step 3: Activate Your Virtual Environment**
 
@@ -36,7 +36,7 @@ From the project's root directory execute the following command.
 source bin/activate
 ```
 
-<p align="right"><a href="#virtualenv_imp_note">Important note!</a></p>
+<p align="right"><a href="#important-note">Important note!</a></p>
 
 #### Important Note
 
