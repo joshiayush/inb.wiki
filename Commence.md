@@ -38,9 +38,9 @@ source bin/activate
 
 <p align="right"><a href="#virtualenv_imp_note">Important note!</a></p>
 
-<div id="virtualenv_imp_note">
-  <strong>Note: Virtual environment setup and activation step should be done after cloning the repository.</strong>
-</div>
+#### Important Note
+
+<strong>Note: Virtual environment setup and activation step should be done after cloning the repository.</strong>
 
 <!-- @TODO(@): Add installation steps for Windows and MacOS. -->
 
