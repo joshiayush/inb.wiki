@@ -13,7 +13,7 @@
 
 <div align="center">
   <a href="https://github.com/joshiayush/inb">
-    <img src="https://github.com/joshiayush/inb/raw/design-doc/images/linkedin.png" alt="Logo" width="80" height="80">
+    <img src="https://github.com/joshiayush/inb/raw/master/images/linkedin.png" alt="Logo" width="80" height="80">
   </a>
   <h3 align="center">inb</h3>
   <p align="center">
