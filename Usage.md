@@ -11,12 +11,26 @@ This section shows how you can use [__inb__][_inb] at a very basic level.
 To send invitations on [LinkedIn][_linkedin] to random people 😂 use `send` command.
 
 ```shell
-python3 inb/inb.py send --email "ayush854032@gmail.com" --password "not-gonna-show-anyone"
+python3 inb/inb.py send --email ayush854032@gmail.com --password not-gonna-show-anyone
 ```
 
-The way the above command work is it takes in your `username` i.e., value for the `--email` flag and your `password` i.e., value for the `--password` flag and sends invitation to `40` random people on [LinkedIn][_linkedin] and by random people I mean people on your `MyNetwork` page.
+The way the above command work is it takes in your `username` i.e., value for the `--email` flag and your `password` i.e., value for the `--password` flag and sends invitation to `20` random people on [LinkedIn][_linkedin] and by random people I mean people on your `MyNetwork` page.
 
-__Note: This command will only send invitation to `40` people on [LinkedIn][_linkedin]__ and that is because the default limit for the command `send` is internally set to `40`, although, you can also give a limit explicitly but that's a future topic.
+__Note: This command will only send invitation to `20` people on [LinkedIn][_linkedin]__ and that is because the default limit for the command `send` is internally set to `20`.
+
+__Overriding default limit:__
+
+```shell
+python3 inb/inb.py send --email ayush854032@gmail.com --password not-gonna-show-anyone --limit 40
+```
+
+You can override the default limit by passing a `--limit` option over the command line, you can maximize the limit upto `80` not above that.
+
+To know more about what else you can do with this command type,
+
+```shell
+python3 inb/inb.py send --help
+```
 
 <p align="right"><a href="#attention-aliens">Attention Aliens!</a></p>
 
