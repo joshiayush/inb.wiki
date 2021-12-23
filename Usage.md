@@ -14,6 +14,16 @@ To send invitations on [LinkedIn][_linkedin] to random people 😂 use `send` co
 python3 inb/inb.py send --email ayush854032@gmail.com --password not-gonna-show-anyone
 ```
 
+<br/>
+
+<div align="center">
+
+<img src="https://github.com/joshiayush/inb/raw/master/media/inb.gif" height="500" />
+
+</div>
+
+<br/>
+
 The way the above command work is it takes in your `username` i.e., value for the `--email` flag and your `password` i.e., value for the `--password` flag and sends invitation to `20` random people on [LinkedIn][_linkedin] and by random people I mean people on your `MyNetwork` page.
 
 __Note: This command will only send invitation to `20` people on [LinkedIn][_linkedin]__ and that is because the default limit for the command `send` is internally set to `20`.
