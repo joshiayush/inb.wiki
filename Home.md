@@ -31,7 +31,15 @@
 </div>
 
 	
-<!-- @TODO(joshiayush): Include a screen shot or a short video of working of inb -->
+<br/>
+
+<div align="center">
+
+<img src="https://github.com/joshiayush/inb/raw/master/media/inb.gif" height="500" />
+
+</div>
+
+<br/>
 
 Word **inb** is made up of two words "**in**" and "**b**" where "**in**" stands for [LinkedIn][_linkedin] which is an _American business and employment-oriented online service that operates via websites and mobile apps_ and "**b**" stands for bot. So by now you've already deduced that inb is a bot that automates [LinkedIn][_linkedin].
 
